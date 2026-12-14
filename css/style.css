@@ -34,7 +34,8 @@ body {
     padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
     background: rgba(10,11,10,.92); backdrop-filter: blur(12px); border-top: 1px solid var(--line);
   }
-  .mbar .btn { flex: 1; padding: .8em 1em; }
+  .mbar .btn { flex: 1 1 0; padding: .8em .6em; white-space: nowrap; text-align: center; font-size: .95rem; }
+  .mbar .btn:first-child { flex-grow: 1.45; }
   body { padding-bottom: 72px; }
   .toast { bottom: 88px; }
 }
