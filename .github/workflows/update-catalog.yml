@@ -1,0 +1,64 @@
+name: Update catalog and publish site
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'   # every 30 minutes
+  push:
+    branches: [main]
+  workflow_dispatch:          # manual "Run workflow" button
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read Telegram channel and rebuild data/catalog.js
+        shell: pwsh
+        run: ./scripts/update-catalog.ps1
+
+      - name: Save the catalog if it changed
+        run: |
+          git add -A data img/phones
+          # Ignore the timestamp line so an unchanged catalog does not create a commit.
+          if git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -vq 'CATALOG_UPDATED'; then
+            git config user.name "catalog-bot"
+            git config user.email "catalog-bot@users.noreply.github.com"
+            git commit -m "Update catalog from Telegram"
+            git push
+            echo "CHANGED=1" >> "$GITHUB_ENV"
+          else
+            git reset -q
+            git checkout -q -- data
+            echo "No changes"
+          fi
+
+      - name: Prepare site files
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
+        run: |
+          mkdir _site
+          cp -r index.html css js data img _site/
+
+      - uses: actions/configure-pages@v5
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
