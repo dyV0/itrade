@@ -44,7 +44,7 @@ function Get-FirstNumber([string]$s) {
 }
 
 function Clean([string]$s, [string]$emoji) {
-    return ($s.Replace($emoji, '')).Trim(' ', '-', ':', [char]0x2014)
+    return ($s.Replace($emoji, '')).Trim([char[]]@([char]' ', [char]'-', [char]':', [char]0x2014))
 }
 
 $items = New-Object System.Collections.ArrayList

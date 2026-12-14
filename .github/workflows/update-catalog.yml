@@ -26,8 +26,16 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Read Telegram channel and rebuild data/catalog.js
+        # If Telegram is unreachable, keep the last saved catalog and still publish.
+        continue-on-error: true
         shell: pwsh
-        run: ./scripts/update-catalog.ps1
+        run: |
+          try { ./scripts/update-catalog.ps1 }
+          catch {
+            $pos = $_.InvocationInfo.PositionMessage -replace "`r?`n", ' | '
+            Write-Host "::error::$($_.Exception.Message) @ $pos"
+            exit 1
+          }
 
       - name: Save the catalog if it changed
         run: |
