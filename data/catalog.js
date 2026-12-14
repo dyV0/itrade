@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-14T18:48:23Z';
+window.CATALOG_UPDATED = '2026-12-14T18:50:08Z';
 window.CATALOG = [
     {
         "id":  274,

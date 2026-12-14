@@ -43,7 +43,7 @@ function Get-FirstNumber([string]$s) {
     return $null
 }
 
-function Clean([string]$s, [string]$emoji) {
+function Remove-Emoji([string]$s, [string]$emoji) {
     return ($s.Replace($emoji, '')).Trim([char[]]@([char]' ', [char]'-', [char]':', [char]0x2014))
 }
 
@@ -81,7 +81,7 @@ for ($page = 0; $page -lt $MaxPages -and $url; $page++) {
         $cashLine  = $lines | Where-Object { $_.Contains($E_FIRE) } | Select-Object -First 1
         if (-not $modelLine -or -not ($priceLine -or $cashLine)) { continue }
 
-        $model = Clean $modelLine $E_APPLE
+        $model = Remove-Emoji $modelLine $E_APPLE
         $tag = ''
         $pm = [regex]::Match($model, '\(([^)]*)\)')
         if ($pm.Success) {
@@ -89,13 +89,13 @@ for ($page = 0; $page -lt $MaxPages -and $url; $page++) {
             $model = ($model.Remove($pm.Index, $pm.Length) -replace '\s+', ' ').Trim()
         }
 
-        $condition = @($lines | Where-Object { $_.Contains($E_PHONE) } | ForEach-Object { Clean $_ $E_PHONE } | Where-Object { $_ })
+        $condition = @($lines | Where-Object { $_.Contains($E_PHONE) } | ForEach-Object { Remove-Emoji $_ $E_PHONE } | Where-Object { $_ })
         $batLine = $lines | Where-Object { $_.Contains($E_BATTERY) } | Select-Object -First 1
         $battery = $null
         if ($batLine) { $bm = [regex]::Match($batLine, '(\d{2,3})\s*%'); if ($bm.Success) { $battery = [int]$bm.Groups[1].Value } }
         $kitLine = $lines | Where-Object { $_.Contains($E_CHECK) } | Select-Object -First 1
         $kit = ''
-        if ($kitLine) { $kit = ((Clean $kitLine $E_CHECK) -replace $RX_KIT, '').Trim() }
+        if ($kitLine) { $kit = ((Remove-Emoji $kitLine $E_CHECK) -replace $RX_KIT, '').Trim() }
 
         $photos = @([regex]::Matches($chunk, "background-image:url\('(https://cdn[^']+)'\)") | ForEach-Object { $_.Groups[1].Value })
         $dm = [regex]::Match($chunk, '<time datetime="([^"]+)"')
