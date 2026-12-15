@@ -1,6 +1,48 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-14T18:50:29Z';
+window.CATALOG_UPDATED = '2026-12-15T14:30:31Z';
 window.CATALOG = [
+  {
+    "id": 284,
+    "url": "https://t.me/iTradeLz/284",
+    "model": "iPhone 13 128Gb Midnight",
+    "tag": "user",
+    "condition": [
+      "Незначні потертості по екрану та корпусу"
+    ],
+    "battery": 100,
+    "kit": "коробка",
+    "price": 17000,
+    "cashPrice": 15000,
+    "photos": [
+      "img/phones/284-1.jpg",
+      "img/phones/284-2.jpg",
+      "img/phones/284-3.jpg",
+      "img/phones/284-4.jpg",
+      "img/phones/284-5.jpg"
+    ],
+    "date": "2026-12-15T08:41:12+00:00"
+  },
+  {
+    "id": 279,
+    "url": "https://t.me/iTradeLz/279",
+    "model": "iPhone 13 Pro Max 256Gb Alpine Green",
+    "tag": "user",
+    "condition": [
+      "Незначні потертості по екрану, скол на рамці"
+    ],
+    "battery": 100,
+    "kit": "рідна коробка",
+    "price": 27000,
+    "cashPrice": 25000,
+    "photos": [
+      "img/phones/279-1.jpg",
+      "img/phones/279-2.jpg",
+      "img/phones/279-3.jpg",
+      "img/phones/279-4.jpg",
+      "img/phones/279-5.jpg"
+    ],
+    "date": "2026-12-15T08:29:14+00:00"
+  },
   {
     "id": 274,
     "url": "https://t.me/iTradeLz/274",
