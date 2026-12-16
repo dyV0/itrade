@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-15T14:30:31Z';
+window.CATALOG_UPDATED = '2026-12-16T07:07:09Z';
 window.CATALOG = [
   {
     "id": 284,
@@ -128,28 +128,6 @@ window.CATALOG = [
       "img/phones/253-5.jpg"
     ],
     "date": "2026-12-11T10:54:47+00:00"
-  },
-  {
-    "id": 248,
-    "url": "https://t.me/iTradeLz/248",
-    "model": "iPhone 15 Pro Max 1Tb Natural Titanium",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 9,9/10"
-    ],
-    "battery": 85,
-    "kit": "рідна коробка",
-    "price": 44000,
-    "cashPrice": 41000,
-    "photos": [
-      "img/phones/248-1.jpg",
-      "img/phones/248-2.jpg",
-      "img/phones/248-3.jpg",
-      "img/phones/248-4.jpg",
-      "img/phones/248-5.jpg"
-    ],
-    "date": "2026-12-11T10:51:54+00:00"
   },
   {
     "id": 243,
@@ -370,28 +348,6 @@ window.CATALOG = [
       "img/phones/167-5.jpg"
     ],
     "date": "2026-11-24T16:47:39+00:00"
-  },
-  {
-    "id": 147,
-    "url": "https://t.me/iTradeLz/147",
-    "model": "iPhone 16 256Gb Teal",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 10/10"
-    ],
-    "battery": 92,
-    "kit": "рідна коробка",
-    "price": 35000,
-    "cashPrice": 33000,
-    "photos": [
-      "img/phones/147-1.jpg",
-      "img/phones/147-2.jpg",
-      "img/phones/147-3.jpg",
-      "img/phones/147-4.jpg",
-      "img/phones/147-5.jpg"
-    ],
-    "date": "2026-11-24T16:46:05+00:00"
   },
   {
     "id": 142,
