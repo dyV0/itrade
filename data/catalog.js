@@ -1,27 +1,6 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-16T07:07:09Z';
+window.CATALOG_UPDATED = '2026-12-18T14:11:11Z';
 window.CATALOG = [
-  {
-    "id": 284,
-    "url": "https://t.me/iTradeLz/284",
-    "model": "iPhone 13 128Gb Midnight",
-    "tag": "user",
-    "condition": [
-      "Незначні потертості по екрану та корпусу"
-    ],
-    "battery": 100,
-    "kit": "коробка",
-    "price": 17000,
-    "cashPrice": 15000,
-    "photos": [
-      "img/phones/284-1.jpg",
-      "img/phones/284-2.jpg",
-      "img/phones/284-3.jpg",
-      "img/phones/284-4.jpg",
-      "img/phones/284-5.jpg"
-    ],
-    "date": "2026-12-15T08:41:12+00:00"
-  },
   {
     "id": 279,
     "url": "https://t.me/iTradeLz/279",
