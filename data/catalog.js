@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-18T14:11:11Z';
+window.CATALOG_UPDATED = '2026-12-19T07:08:21Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -305,28 +305,6 @@ window.CATALOG = [
       "img/phones/187-5.jpg"
     ],
     "date": "2026-11-24T16:48:44+00:00"
-  },
-  {
-    "id": 167,
-    "url": "https://t.me/iTradeLz/167",
-    "model": "iPhone 15 Plus 128Gb Blue",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 10/10"
-    ],
-    "battery": 86,
-    "kit": "рідна коробка",
-    "price": 28000,
-    "cashPrice": 26000,
-    "photos": [
-      "img/phones/167-1.jpg",
-      "img/phones/167-2.jpg",
-      "img/phones/167-3.jpg",
-      "img/phones/167-4.jpg",
-      "img/phones/167-5.jpg"
-    ],
-    "date": "2026-11-24T16:47:39+00:00"
   },
   {
     "id": 142,
