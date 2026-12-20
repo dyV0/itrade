@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-19T07:08:21Z';
+window.CATALOG_UPDATED = '2026-12-20T14:56:25Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -12,7 +12,7 @@ window.CATALOG = [
     "battery": 100,
     "kit": "рідна коробка",
     "price": 27000,
-    "cashPrice": 25000,
+    "cashPrice": null,
     "photos": [
       "img/phones/279-1.jpg",
       "img/phones/279-2.jpg",
@@ -33,7 +33,7 @@ window.CATALOG = [
     "battery": 97,
     "kit": "рідна коробка",
     "price": 27000,
-    "cashPrice": 25000,
+    "cashPrice": null,
     "photos": [
       "img/phones/274-1.jpg",
       "img/phones/274-2.jpg",
@@ -54,7 +54,7 @@ window.CATALOG = [
     "battery": 88,
     "kit": "рідна коробка",
     "price": 48000,
-    "cashPrice": 45000,
+    "cashPrice": null,
     "photos": [
       "img/phones/269-1.jpg",
       "img/phones/269-2.jpg",
