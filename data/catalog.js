@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-20T14:56:25Z';
+window.CATALOG_UPDATED = '2026-12-21T17:02:01Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -107,28 +107,6 @@ window.CATALOG = [
       "img/phones/253-5.jpg"
     ],
     "date": "2026-12-11T10:54:47+00:00"
-  },
-  {
-    "id": 243,
-    "url": "https://t.me/iTradeLz/243",
-    "model": "iPhone 16 128Gb Black",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 10/10"
-    ],
-    "battery": 90,
-    "kit": "рідна коробка",
-    "price": 33000,
-    "cashPrice": 31000,
-    "photos": [
-      "img/phones/243-1.jpg",
-      "img/phones/243-2.jpg",
-      "img/phones/243-3.jpg",
-      "img/phones/243-4.jpg",
-      "img/phones/243-5.jpg"
-    ],
-    "date": "2026-12-11T09:54:57+00:00"
   },
   {
     "id": 233,
