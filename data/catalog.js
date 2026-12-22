@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-21T17:02:01Z';
+window.CATALOG_UPDATED = '2026-12-22T12:14:50Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -283,27 +283,5 @@ window.CATALOG = [
       "img/phones/187-5.jpg"
     ],
     "date": "2026-11-24T16:48:44+00:00"
-  },
-  {
-    "id": 142,
-    "url": "https://t.me/iTradeLz/142",
-    "model": "iPhone 15 128Gb Ping",
-    "tag": "user",
-    "condition": [
-      "Корпус 9.9/10",
-      "Екран 10/10"
-    ],
-    "battery": 88,
-    "kit": "рідна коробка",
-    "price": 27000,
-    "cashPrice": 25000,
-    "photos": [
-      "img/phones/142-1.jpg",
-      "img/phones/142-2.jpg",
-      "img/phones/142-3.jpg",
-      "img/phones/142-4.jpg",
-      "img/phones/142-5.jpg"
-    ],
-    "date": "2026-11-24T16:45:38+00:00"
   }
 ];
