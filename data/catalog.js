@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-22T12:14:50Z';
+window.CATALOG_UPDATED = '2026-12-23T11:00:44Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -217,28 +217,6 @@ window.CATALOG = [
       "img/phones/213-5.jpg"
     ],
     "date": "2026-12-09T10:30:44+00:00"
-  },
-  {
-    "id": 208,
-    "url": "https://t.me/iTradeLz/208",
-    "model": "iPhone 15 128Gb Black",
-    "tag": "user",
-    "condition": [
-      "Корпус 9,5/10",
-      "Екран 10/10"
-    ],
-    "battery": 83,
-    "kit": "рідна коробка",
-    "price": 27000,
-    "cashPrice": 25000,
-    "photos": [
-      "img/phones/208-1.jpg",
-      "img/phones/208-2.jpg",
-      "img/phones/208-3.jpg",
-      "img/phones/208-4.jpg",
-      "img/phones/208-5.jpg"
-    ],
-    "date": "2026-12-08T15:49:17+00:00"
   },
   {
     "id": 192,
