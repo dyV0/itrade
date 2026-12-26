@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-23T11:00:44Z';
+window.CATALOG_UPDATED = '2026-12-26T19:11:38Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -131,28 +131,6 @@ window.CATALOG = [
     "date": "2026-12-10T10:25:30+00:00"
   },
   {
-    "id": 228,
-    "url": "https://t.me/iTradeLz/228",
-    "model": "iPhone 15 Pro 256Gb Natural Titanium",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 10/10"
-    ],
-    "battery": 100,
-    "kit": "рідна коробка",
-    "price": 38000,
-    "cashPrice": 36000,
-    "photos": [
-      "img/phones/228-1.jpg",
-      "img/phones/228-2.jpg",
-      "img/phones/228-3.jpg",
-      "img/phones/228-4.jpg",
-      "img/phones/228-5.jpg"
-    ],
-    "date": "2026-12-09T11:22:48+00:00"
-  },
-  {
     "id": 223,
     "url": "https://t.me/iTradeLz/223",
     "model": "iPhone 14 Pro Max 256Gb Deep purple",
@@ -173,28 +151,6 @@ window.CATALOG = [
       "img/phones/223-5.jpg"
     ],
     "date": "2026-12-09T11:15:58+00:00"
-  },
-  {
-    "id": 218,
-    "url": "https://t.me/iTradeLz/218",
-    "model": "iPhone 16 Pro 256Gb Black Titanium",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 10/10"
-    ],
-    "battery": 89,
-    "kit": "рідна коробка",
-    "price": 48000,
-    "cashPrice": 45000,
-    "photos": [
-      "img/phones/218-1.jpg",
-      "img/phones/218-2.jpg",
-      "img/phones/218-3.jpg",
-      "img/phones/218-4.jpg",
-      "img/phones/218-5.jpg"
-    ],
-    "date": "2026-12-09T10:35:26+00:00"
   },
   {
     "id": 213,
