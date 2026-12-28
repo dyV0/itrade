@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-26T19:11:38Z';
+window.CATALOG_UPDATED = '2026-12-28T17:58:37Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -63,28 +63,6 @@ window.CATALOG = [
       "img/phones/269-5.jpg"
     ],
     "date": "2026-12-12T12:11:20+00:00"
-  },
-  {
-    "id": 258,
-    "url": "https://t.me/iTradeLz/258",
-    "model": "iPhone 17 Pro 256Gb Deep Blue",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 9,8/10"
-    ],
-    "battery": 100,
-    "kit": "рідна коробка",
-    "price": 58000,
-    "cashPrice": 55000,
-    "photos": [
-      "img/phones/258-1.jpg",
-      "img/phones/258-2.jpg",
-      "img/phones/258-3.jpg",
-      "img/phones/258-4.jpg",
-      "img/phones/258-5.jpg"
-    ],
-    "date": "2026-12-11T10:57:45+00:00"
   },
   {
     "id": 253,
