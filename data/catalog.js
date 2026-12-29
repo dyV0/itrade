@@ -1,5 +1,5 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-28T17:58:37Z';
+window.CATALOG_UPDATED = '2026-12-29T01:28:19Z';
 window.CATALOG = [
   {
     "id": 279,
@@ -85,28 +85,6 @@ window.CATALOG = [
       "img/phones/253-5.jpg"
     ],
     "date": "2026-12-11T10:54:47+00:00"
-  },
-  {
-    "id": 233,
-    "url": "https://t.me/iTradeLz/233",
-    "model": "iPhone 17 Pro 256Gb Cosmic Orange",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 10/10"
-    ],
-    "battery": 99,
-    "kit": "рідна коробка",
-    "price": 58000,
-    "cashPrice": 55000,
-    "photos": [
-      "img/phones/233-1.jpg",
-      "img/phones/233-2.jpg",
-      "img/phones/233-3.jpg",
-      "img/phones/233-4.jpg",
-      "img/phones/233-5.jpg"
-    ],
-    "date": "2026-12-10T10:25:30+00:00"
   },
   {
     "id": 223,
