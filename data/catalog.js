@@ -1,6 +1,27 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-29T16:51:47Z';
+window.CATALOG_UPDATED = '2026-12-29T22:30:30Z';
 window.CATALOG = [
+  {
+    "id": 305,
+    "url": "https://t.me/iTradeLz/305",
+    "model": "iPhone 14 Pro 256Gb Silver",
+    "tag": "user",
+    "condition": [
+      "Ідеальний стан, невеликі цятки по бокам від чохла"
+    ],
+    "battery": 100,
+    "kit": "рідна коробка",
+    "price": 32000,
+    "cashPrice": null,
+    "photos": [
+      "img/phones/305-1.jpg",
+      "img/phones/305-2.jpg",
+      "img/phones/305-3.jpg",
+      "img/phones/305-4.jpg",
+      "img/phones/305-5.jpg"
+    ],
+    "date": "2026-12-29T17:50:38+00:00"
+  },
   {
     "id": 300,
     "url": "https://t.me/iTradeLz/300",
