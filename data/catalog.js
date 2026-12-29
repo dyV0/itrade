@@ -1,6 +1,69 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-29T01:28:19Z';
+window.CATALOG_UPDATED = '2026-12-29T16:51:47Z';
 window.CATALOG = [
+  {
+    "id": 300,
+    "url": "https://t.me/iTradeLz/300",
+    "model": "iPhone 12 128Gb White",
+    "tag": "user",
+    "condition": [
+      "Ідеальний стан"
+    ],
+    "battery": 100,
+    "kit": "рідна коробка",
+    "price": 14000,
+    "cashPrice": null,
+    "photos": [
+      "img/phones/300-1.jpg",
+      "img/phones/300-2.jpg",
+      "img/phones/300-3.jpg",
+      "img/phones/300-4.jpg",
+      "img/phones/300-5.jpg"
+    ],
+    "date": "2026-12-29T14:13:19+00:00"
+  },
+  {
+    "id": 295,
+    "url": "https://t.me/iTradeLz/295",
+    "model": "iPhone 17 Pro Max 512Gb Cosmic Orange",
+    "tag": "user",
+    "condition": [
+      "Ідеальний стан"
+    ],
+    "battery": 96,
+    "kit": "рідна коробка",
+    "price": 64000,
+    "cashPrice": null,
+    "photos": [
+      "img/phones/295-1.jpg",
+      "img/phones/295-2.jpg",
+      "img/phones/295-3.jpg",
+      "img/phones/295-4.jpg",
+      "img/phones/295-5.jpg"
+    ],
+    "date": "2026-12-29T13:19:11+00:00"
+  },
+  {
+    "id": 290,
+    "url": "https://t.me/iTradeLz/290",
+    "model": "iPhone 17 Pro 256Gb Cosmic Orange",
+    "tag": "user",
+    "condition": [
+      "Ідеальний стан"
+    ],
+    "battery": 99,
+    "kit": "рідна коробка",
+    "price": 58000,
+    "cashPrice": null,
+    "photos": [
+      "img/phones/290-1.jpg",
+      "img/phones/290-2.jpg",
+      "img/phones/290-3.jpg",
+      "img/phones/290-4.jpg",
+      "img/phones/290-5.jpg"
+    ],
+    "date": "2026-12-29T13:13:56+00:00"
+  },
   {
     "id": 279,
     "url": "https://t.me/iTradeLz/279",
