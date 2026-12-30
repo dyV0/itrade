@@ -1,6 +1,27 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-29T22:30:30Z';
+window.CATALOG_UPDATED = '2026-12-30T18:17:11Z';
 window.CATALOG = [
+  {
+    "id": 316,
+    "url": "https://t.me/iTradeLz/316",
+    "model": "iPhone 15 Pro 256Gb Natural Titanium",
+    "tag": "user",
+    "condition": [
+      "Ідеальний стан"
+    ],
+    "battery": 100,
+    "kit": "рідна коробка",
+    "price": 38000,
+    "cashPrice": null,
+    "photos": [
+      "img/phones/316-1.jpg",
+      "img/phones/316-2.jpg",
+      "img/phones/316-3.jpg",
+      "img/phones/316-4.jpg",
+      "img/phones/316-5.jpg"
+    ],
+    "date": "2026-12-30T18:07:51+00:00"
+  },
   {
     "id": 305,
     "url": "https://t.me/iTradeLz/305",
@@ -84,27 +105,6 @@ window.CATALOG = [
       "img/phones/290-5.jpg"
     ],
     "date": "2026-12-29T13:13:56+00:00"
-  },
-  {
-    "id": 279,
-    "url": "https://t.me/iTradeLz/279",
-    "model": "iPhone 13 Pro Max 256Gb Alpine Green",
-    "tag": "user",
-    "condition": [
-      "Незначні потертості по екрану, скол на рамці"
-    ],
-    "battery": 100,
-    "kit": "рідна коробка",
-    "price": 27000,
-    "cashPrice": null,
-    "photos": [
-      "img/phones/279-1.jpg",
-      "img/phones/279-2.jpg",
-      "img/phones/279-3.jpg",
-      "img/phones/279-4.jpg",
-      "img/phones/279-5.jpg"
-    ],
-    "date": "2026-12-15T08:29:14+00:00"
   },
   {
     "id": 274,
