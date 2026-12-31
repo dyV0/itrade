@@ -1,27 +1,6 @@
 // Auto-generated from t.me/iTradeLz - do not edit by hand.
-window.CATALOG_UPDATED = '2026-12-30T18:17:11Z';
+window.CATALOG_UPDATED = '2026-12-31T20:18:01Z';
 window.CATALOG = [
-  {
-    "id": 316,
-    "url": "https://t.me/iTradeLz/316",
-    "model": "iPhone 15 Pro 256Gb Natural Titanium",
-    "tag": "user",
-    "condition": [
-      "Ідеальний стан"
-    ],
-    "battery": 100,
-    "kit": "рідна коробка",
-    "price": 38000,
-    "cashPrice": null,
-    "photos": [
-      "img/phones/316-1.jpg",
-      "img/phones/316-2.jpg",
-      "img/phones/316-3.jpg",
-      "img/phones/316-4.jpg",
-      "img/phones/316-5.jpg"
-    ],
-    "date": "2026-12-30T18:07:51+00:00"
-  },
   {
     "id": 305,
     "url": "https://t.me/iTradeLz/305",
@@ -42,27 +21,6 @@ window.CATALOG = [
       "img/phones/305-5.jpg"
     ],
     "date": "2026-12-29T17:50:38+00:00"
-  },
-  {
-    "id": 300,
-    "url": "https://t.me/iTradeLz/300",
-    "model": "iPhone 12 128Gb White",
-    "tag": "user",
-    "condition": [
-      "Ідеальний стан"
-    ],
-    "battery": 100,
-    "kit": "рідна коробка",
-    "price": 14000,
-    "cashPrice": null,
-    "photos": [
-      "img/phones/300-1.jpg",
-      "img/phones/300-2.jpg",
-      "img/phones/300-3.jpg",
-      "img/phones/300-4.jpg",
-      "img/phones/300-5.jpg"
-    ],
-    "date": "2026-12-29T14:13:19+00:00"
   },
   {
     "id": 295,
@@ -128,27 +86,6 @@ window.CATALOG = [
     "date": "2026-12-12T12:15:41+00:00"
   },
   {
-    "id": 269,
-    "url": "https://t.me/iTradeLz/269",
-    "model": "iPhone 16 Pro Max 256Gb Natural Titanium",
-    "tag": "user",
-    "condition": [
-      "В ідеальному стані"
-    ],
-    "battery": 88,
-    "kit": "рідна коробка",
-    "price": 48000,
-    "cashPrice": null,
-    "photos": [
-      "img/phones/269-1.jpg",
-      "img/phones/269-2.jpg",
-      "img/phones/269-3.jpg",
-      "img/phones/269-4.jpg",
-      "img/phones/269-5.jpg"
-    ],
-    "date": "2026-12-12T12:11:20+00:00"
-  },
-  {
     "id": 253,
     "url": "https://t.me/iTradeLz/253",
     "model": "iPhone 16 Pro 128Gb Desert Titanium",
@@ -191,28 +128,6 @@ window.CATALOG = [
       "img/phones/223-5.jpg"
     ],
     "date": "2026-12-09T11:15:58+00:00"
-  },
-  {
-    "id": 213,
-    "url": "https://t.me/iTradeLz/213",
-    "model": "iPhone 17 256Gb Lavender",
-    "tag": "user",
-    "condition": [
-      "Корпус 10/10",
-      "Екран 10/10"
-    ],
-    "battery": 97,
-    "kit": "рідна коробка",
-    "price": 45000,
-    "cashPrice": 42000,
-    "photos": [
-      "img/phones/213-1.jpg",
-      "img/phones/213-2.jpg",
-      "img/phones/213-3.jpg",
-      "img/phones/213-4.jpg",
-      "img/phones/213-5.jpg"
-    ],
-    "date": "2026-12-09T10:30:44+00:00"
   },
   {
     "id": 192,
